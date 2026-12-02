@@ -984,6 +984,7 @@ def self_check(stack_ops, deque_ops):
 
     print("\n=== Самопроверка ===")
 
+    check_invariants()
     check_recursion()
     check_dynamic_array()
     check_stack()
