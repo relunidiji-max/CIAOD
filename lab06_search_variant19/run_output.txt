@@ -1,0 +1,72 @@
+Вариант 19; seed=49
+self_check: OK — границы, дубликаты и 500 случайных массивов
+\nРаспределение: uniform
+n=  1000 present linear        comparisons=   475.31 time=0.003829s
+n=  1000 present binary        comparisons=    16.59 time=0.000193s
+n=  1000 present interpolation comparisons=    13.55 time=0.000177s
+n=  1000 absent  linear        comparisons=  1000.00 time=0.008931s
+n=  1000 absent  binary        comparisons=    18.82 time=0.000199s
+n=  1000 absent  interpolation comparisons=     6.00 time=0.000080s
+n=  3000 present linear        comparisons=  1494.82 time=0.014070s
+n=  3000 present binary        comparisons=    19.87 time=0.000237s
+n=  3000 present interpolation comparisons=    15.90 time=0.000208s
+n=  3000 absent  linear        comparisons=  3000.00 time=0.028361s
+n=  3000 absent  binary        comparisons=    22.57 time=0.000242s
+n=  3000 absent  interpolation comparisons=     8.29 time=0.000107s
+n= 10000 present linear        comparisons=  4886.46 time=0.046978s
+n= 10000 present binary        comparisons=    23.80 time=0.000318s
+n= 10000 present interpolation comparisons=    17.12 time=0.000223s
+n= 10000 absent  linear        comparisons= 10000.00 time=0.115455s
+n= 10000 absent  binary        comparisons=    26.23 time=0.000281s
+n= 10000 absent  interpolation comparisons=     7.89 time=0.000104s
+n= 30000 present linear        comparisons= 15909.34 time=0.176010s
+n= 30000 present binary        comparisons=    26.60 time=0.000361s
+n= 30000 present interpolation comparisons=    16.77 time=0.000232s
+n= 30000 absent  linear        comparisons= 30000.00 time=0.327895s
+n= 30000 absent  binary        comparisons=    28.79 time=0.000317s
+n= 30000 absent  interpolation comparisons=     8.72 time=0.000119s
+n=100000 present binary        comparisons=    30.44 time=0.000385s
+n=100000 present interpolation comparisons=    19.07 time=0.000266s
+n=100000 absent  binary        comparisons=    32.65 time=0.000385s
+n=100000 absent  interpolation comparisons=     8.63 time=0.000177s
+\nРаспределение: exponential
+n=  1000 present linear        comparisons=   485.65 time=0.003928s
+n=  1000 present binary        comparisons=    15.86 time=0.000185s
+n=  1000 present interpolation comparisons=   101.33 time=0.001224s
+n=  1000 absent  linear        comparisons=  1000.00 time=0.008972s
+n=  1000 absent  binary        comparisons=    18.85 time=0.000202s
+n=  1000 absent  interpolation comparisons=    29.82 time=0.000358s
+n=  3000 present linear        comparisons=  1562.90 time=0.014799s
+n=  3000 present binary        comparisons=    18.37 time=0.000234s
+n=  3000 present interpolation comparisons=   176.88 time=0.002110s
+n=  3000 absent  linear        comparisons=  3000.00 time=0.029972s
+n=  3000 absent  binary        comparisons=    22.34 time=0.000243s
+n=  3000 absent  interpolation comparisons=    33.44 time=0.000453s
+n= 10000 present linear        comparisons=  4937.69 time=0.049088s
+n= 10000 present binary        comparisons=    19.28 time=0.000232s
+n= 10000 present interpolation comparisons=   235.25 time=0.003048s
+n= 10000 absent  linear        comparisons= 10000.00 time=0.097750s
+n= 10000 absent  binary        comparisons=    26.54 time=0.000364s
+n= 10000 absent  interpolation comparisons=    41.23 time=0.000552s
+n= 30000 present linear        comparisons= 15935.46 time=0.162449s
+n= 30000 present binary        comparisons=    20.04 time=0.000293s
+n= 30000 present interpolation comparisons=   260.80 time=0.003547s
+n= 30000 absent  linear        comparisons= 30000.00 time=0.305895s
+n= 30000 absent  binary        comparisons=    28.65 time=0.000329s
+n= 30000 absent  interpolation comparisons=    34.59 time=0.000430s
+n=100000 present binary        comparisons=    19.57 time=0.000241s
+n=100000 present interpolation comparisons=   374.43 time=0.005317s
+n=100000 absent  binary        comparisons=    32.59 time=0.000361s
+n=100000 absent  interpolation comparisons=    46.05 time=0.000592s
+Готово: /mnt/data/lab06_search_variant19/results
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
